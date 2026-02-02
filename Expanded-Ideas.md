@@ -1,3 +1,3 @@
 # ჩამონათვალი
 
-- [აფთიაქის ფასების თრექერი](Price-Tracker-App) 
+- [აფთიაქის ფასების თრექერი](Pharmacy-Price-Tracker-App) 
