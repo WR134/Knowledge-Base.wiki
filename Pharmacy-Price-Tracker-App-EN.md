@@ -54,7 +54,7 @@ Future expansion candidates: Pharmhouse, Natali Pharm, ABC Pharma, and regional 
 
 ### 5.2 Price History & Trends
 
-- 30-day price history chart for every product
+- 7-day price history chart for every product
 - Extended history (90 days, 1 year) for premium users
 - Price trend indicators (rising, falling, stable)
 - Average price calculations
@@ -285,7 +285,7 @@ pharma-ge/
 
 ### 7.2 Development Phases
 
-#### Phase 1: Web MVP (Weeks 1-6)
+#### Phase 1: Web MVP (Weeks 1-2)
 
 **Goal:** Functional web app with core features, deployed and testable.
 
@@ -300,22 +300,22 @@ pharma-ge/
 
 **MVP scope:**
 - 2 pharmacies (PSP, Aversi)
-- ~200 manually curated popular medications
+- product matching logic finalized
 - Product search and price comparison
 - 7-day price history
 - Basic watchlist (no notifications yet)
 - Web only
 
-#### Phase 2: Full Web App (Weeks 7-10)
+#### Phase 2: Full Web App (Week 3)
 
 | Week | Focus | Deliverables |
 |------|-------|-------------|
 | 7 | Add GPC + PharmaDepot scrapers | 4 pharmacies covered |
 | 8 | Push notifications | FCM integration, watchlist alerts |
 | 9 | Premium features | Extended history, unlimited watchlist |
-| 10 | Marketing & launch | SEO, social media, user acquisition |
 
-#### Phase 3: Mobile App (Weeks 11-16)
+
+#### Phase 3: Mobile App (Weeks 4-5)
 
 | Week | Focus | Deliverables |
 |------|-------|-------------|
@@ -475,6 +475,7 @@ With minimal costs ($0-5/month at start), the app is profitable from its very fi
 | Direct competitor (pharmacy price comparison) | None known | Blue ocean opportunity |
 | Individual pharmacy apps | Exist (Aversi, PSP) | Only show their own prices |
 | Google search | Indirect | No real-time price comparison |
+| Glovo & Wolt | shows all pharmacy prices for given product | Unreliable search, no price alerts
 
 ### 11.3 Growth Timeline Expectations
 
@@ -494,7 +495,6 @@ With minimal costs ($0-5/month at start), the app is profitable from its very fi
 | Pharmacies block scraping | 🔴 High | Medium | Rotate IPs, respectful intervals, pursue API partnerships |
 | Product matching too complex | 🔴 High | High | Start small (200 products), manual curation, iterate |
 | Low user adoption | 🟡 Medium | Medium | Focus on solving real pain point, social media marketing |
-| Competitor launches | 🟡 Medium | Low | First mover advantage, fast iteration |
 | Legal/ToS issues | 🟡 Medium | Low | Consult lawyer, pursue official partnerships |
 | Scraper breaks frequently | 🟡 Medium | High | Monitoring, modular design, quick fix workflow |
 | Scaling costs | 🟢 Low | Low | Costs grow slowly, revenue should outpace |
@@ -506,12 +506,9 @@ With minimal costs ($0-5/month at start), the app is profitable from its very fi
 | Opportunity | Description | Potential |
 |-------------|-------------|-----------|
 | **More pharmacies** | Add Pharmhouse, Natali Pharm, regional chains | Medium |
-| **Grocery prices** | Expand to supermarket price comparison | High |
 | **Electronics/retail** | Price tracking for other product categories | High |
 | **Regional expansion** | Armenia, Azerbaijan — similar markets | High |
 | **B2B analytics** | Sell pricing intelligence to pharmacies/distributors | Medium-High |
-| **Delivery integration** | Partner with delivery services, take commission | Medium |
-| **Insurance integration** | Show prices after insurance coverage | Medium |
 | **Chrome extension** | Show prices while browsing pharmacy websites | Low-Medium |
 
 ---
