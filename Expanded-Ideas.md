@@ -1,3 +1,3 @@
 # ჩამონათვალი
 
-- [ფასების თრექერი](Price Tracker App) 
+- [ფასების თრექერი](Price-Tracker-App) 
