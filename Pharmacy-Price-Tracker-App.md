@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>🏥 PharmaGE — საქართველოს აფთიაქის ფასების ტრეკერი</h1>
+<!--StartFragment--><html><head></head><body><h1>🏥 საქართველოს აფთიაქის ფასების ტრეკერი</h1>
 <h2>აპლიკაციის სპეციფიკაცია და ბიზნეს-გეგმა</h2>
 <p><strong>ვერსია:</strong> 1.0<br>
 <strong>თარიღი:</strong> 2026 წლის 2 თებერვალი<br>
